@@ -8,6 +8,7 @@
 
 ## cdnjs 2026 Usage Stats
 
+* [November 2026](cdnjs_November_2026.md)
 * [October 2026](cdnjs_October_2026.md)
 * [September 2026](cdnjs_September_2026.md)
 * [August 2026](cdnjs_August_2026.md)
