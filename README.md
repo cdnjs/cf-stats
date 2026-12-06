@@ -13,7 +13,7 @@ These reports are created by cdnjs with data provided by Cloudflare.
 
 ## Latest Stats
 
-> **📈 [October 2026](2026/cdnjs_October_2026.md)**
+> **📈 [November 2026](2026/cdnjs_November_2026.md)**
 
 ## Graphs
 
@@ -37,6 +37,7 @@ These reports are created by cdnjs with data provided by Cloudflare.
 
 ### [2026](2026)
 
+* [November 2026](2026/cdnjs_November_2026.md)
 * [October 2026](2026/cdnjs_October_2026.md)
 * [September 2026](2026/cdnjs_September_2026.md)
 * [August 2026](2026/cdnjs_August_2026.md)
